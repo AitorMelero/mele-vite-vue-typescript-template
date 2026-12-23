@@ -1,0 +1,7 @@
+{
+    "name": "mele-vite-vue-typescript-template",
+    "private": true,
+    "version": "0.0.0",
+    "type": "module",
+    "packageManager": "pnpm@11.29.1"
+}
