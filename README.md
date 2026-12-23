@@ -33,6 +33,10 @@ pnpm dev
 | `pnpm test:ui`                       | Vitest con interfaz web                            |
 | `pnpm check`                         | `format:check` + `lint:js:check` + `test:coverage` |
 
+## CI
+
+El workflow `.github/workflows/check.yml` ejecuta `pnpm check` en cada pull request y en los pushes a `main`.
+
 ## Estructura
 
 ```
